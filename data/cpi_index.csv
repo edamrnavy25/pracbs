@@ -1,0 +1,9 @@
+Commodity,Base_Price_2020,Current_Price_2025,Base_Qty,Current_Qty,Weight_Percent
+Rice (per kg),42.0,58.0,25,24,18.0
+Wheat Flour (per kg),30.0,41.0,20,22,14.0
+Milk (per litre),48.0,64.0,30,32,16.0
+Cooking Oil (per litre),110.0,155.0,5,5,10.0
+Vegetables Basket,35.0,52.0,18,16,12.0
+Electricity (per 100 units),520.0,680.0,3,4,10.0
+Cooking Gas (LPG Cylinder),650.0,910.0,1,1,8.0
+Public Transport Pass,400.0,520.0,2,2,12.0
