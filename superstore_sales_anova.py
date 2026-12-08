@@ -1,5 +1,5 @@
 """
-Q.13 (B): Determine whether sales differ significantly across product categories
+Determine whether sales differ significantly across product categories
 using ANOVA. Dataset Source: Kaggle - Superstore Sales Dataset
 """
 
@@ -56,7 +56,7 @@ def main():
     plt.title("Mean Sales Across Product Categories (95% CI)")
     plt.ylabel("Mean Sales")
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q13_B_superstore_anova.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "superstore_anova.png"), dpi=150)
     plt.show()
 
 

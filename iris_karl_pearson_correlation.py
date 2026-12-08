@@ -1,5 +1,5 @@
 """
-Q.20 (A): Compute Karl Pearson's Correlation Coefficient among the numerical
+Compute Karl Pearson's Correlation Coefficient among the numerical
 variables. Dataset Source: Scikit-learn Built-in Dataset / UCI Iris Dataset
 """
 
@@ -50,7 +50,7 @@ def main():
     sns.heatmap(corr_matrix, annot=True, cmap="coolwarm", fmt=".3f", linewidths=0.5)
     plt.title("Karl Pearson Correlation Heatmap - Iris Dataset")
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q20_A_iris_pearson_corr.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "iris_pearson_corr.png"), dpi=150)
     plt.show()
 
 

@@ -1,5 +1,5 @@
 """
-Q.7 (B): Apply Chi-Square tests and inferential statistical techniques on
+Apply Chi-Square tests and inferential statistical techniques on
 real-world data. Dataset Source: Kaggle - Titanic Dataset
 """
 

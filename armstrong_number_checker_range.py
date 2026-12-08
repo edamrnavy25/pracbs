@@ -1,5 +1,5 @@
 """
-Q.3 (A): Write a Python program to accept a number and check whether it is an
+Write a Python program to accept a number and check whether it is an
 Armstrong number. Also display all Armstrong numbers within a given range.
 """
 

@@ -1,5 +1,5 @@
 """
-Q.3 (B): Develop a Multiple Linear Regression model to predict car prices using
+Develop a Multiple Linear Regression model to predict car prices using
 multiple features. Dataset Source: Kaggle - Car Price Prediction Dataset
 """
 
@@ -74,7 +74,7 @@ def main():
     axes[1].set_ylabel("Residuals")
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q03_B_car_price_mlr.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "car_price_mlr.png"), dpi=150)
     plt.show()
 
 

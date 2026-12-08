@@ -1,5 +1,5 @@
 """
-Q.15 (B): Understand the concepts of probability, conditional probability, and
+Understand the concepts of probability, conditional probability, and
 Bayes' Theorem using a real-world dataset. Dataset Source: Kaggle - Titanic Dataset
 """
 
@@ -78,7 +78,7 @@ def main():
     axes[1].tick_params(axis="x", rotation=0)
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q15_B_titanic_bayes_probability.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "titanic_bayes_probability.png"), dpi=150)
     plt.show()
 
 

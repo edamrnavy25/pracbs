@@ -1,5 +1,5 @@
 """
-Q.11 (B): Study the characteristics of the Normal Distribution and demonstrate
+Study the characteristics of the Normal Distribution and demonstrate
 the Central Limit Theorem.
 """
 
@@ -58,7 +58,7 @@ def main():
 
     plt.suptitle("Central Limit Theorem: Sample Means Converging to Normal Distribution", fontsize=13)
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q11_B_normal_and_clt.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "normal_and_clt.png"), dpi=150)
     plt.show()
 
 

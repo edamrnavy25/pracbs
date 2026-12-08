@@ -1,5 +1,5 @@
 """
-Q.12 (B): Develop a Simple Linear Regression model to predict house prices based
+Develop a Simple Linear Regression model to predict house prices based
 on area. Dataset Source: Kaggle - House Price Prediction Dataset
 """
 
@@ -61,7 +61,7 @@ def main():
     plt.legend()
     plt.grid(alpha=0.3)
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q12_B_house_price_slr.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "house_price_slr.png"), dpi=150)
     plt.show()
 
 

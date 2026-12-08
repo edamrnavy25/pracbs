@@ -1,5 +1,5 @@
 """
-Q.2 (A): Write a Python program using a function to accept a number and check
+Write a Python program using a function to accept a number and check
 whether it is prime or not. Then display all prime numbers between 1 and n.
 """
 

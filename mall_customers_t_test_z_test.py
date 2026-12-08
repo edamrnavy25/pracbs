@@ -1,5 +1,5 @@
 """
-Q.2 (B): Perform hypothesis testing using t-test and z-test.
+Perform hypothesis testing using t-test and z-test.
 Dataset Source: Kaggle - Mall Customers Dataset
 """
 

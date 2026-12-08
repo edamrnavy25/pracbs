@@ -1,5 +1,5 @@
 """
-Q.10 (B): Construct and interpret Index Numbers for consumer prices.
+Construct and interpret Index Numbers for consumer prices.
 Dataset Source: Government Open Data
 """
 
@@ -60,7 +60,7 @@ def main():
     plt.gca().invert_yaxis()
     plt.legend()
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q10_B_consumer_price_index.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "consumer_price_index.png"), dpi=150)
     plt.show()
 
 

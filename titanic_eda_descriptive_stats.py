@@ -1,5 +1,5 @@
 """
-Q.7 (A): Perform exploratory data analysis and descriptive statistical analysis.
+Perform exploratory data analysis and descriptive statistical analysis.
 Dataset Source: Kaggle - Titanic Dataset
 """
 
@@ -61,7 +61,7 @@ def main():
     axes[1, 1].set_title("Correlation Heatmap")
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q07_A_titanic_eda.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "titanic_eda.png"), dpi=150)
     plt.show()
 
 

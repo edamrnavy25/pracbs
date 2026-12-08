@@ -1,5 +1,5 @@
 """
-Q.4 (B): Apply appropriate regression techniques to solve a real-world business
+Apply appropriate regression techniques to solve a real-world business
 problem using a suitable dataset (Advertising Spend -> Sales Prediction).
 """
 
@@ -83,7 +83,7 @@ def main():
     axes[1].set_ylabel("Predicted Sales")
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q04_B_business_regression.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "business_regression.png"), dpi=150)
     plt.show()
 
 

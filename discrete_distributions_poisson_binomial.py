@@ -1,5 +1,5 @@
 """
-Q.6 (B): Analyze discrete probability distributions using retail transaction data.
+Analyze discrete probability distributions using retail transaction data.
 Compute Poisson probabilities and plot Binomial and Poisson probability distributions.
 """
 
@@ -64,7 +64,7 @@ def main():
     axes[1].set_ylabel("Probability P(X = k)")
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q06_B_discrete_distributions.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "discrete_distributions.png"), dpi=150)
     plt.show()
 
 

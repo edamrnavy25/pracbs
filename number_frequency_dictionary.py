@@ -1,5 +1,5 @@
 """
-Q.5 (A): Write a Python program to accept a list of numbers and create a
+Write a Python program to accept a list of numbers and create a
 dictionary showing the frequency of each number.
 """
 

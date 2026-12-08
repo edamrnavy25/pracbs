@@ -1,5 +1,5 @@
 """
-Q.9 (B): Analyze the components of a time series.
+Analyze the components of a time series.
 Dataset Source: Kaggle - Air Passengers Dataset
 """
 
@@ -43,7 +43,7 @@ def main():
     fig.set_size_inches(11, 8)
     fig.suptitle("Time Series Decomposition (Multiplicative) - Air Passengers", fontsize=13, y=1.01)
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q09_B_airpassengers_decomposition.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "airpassengers_decomposition.png"), dpi=150)
     plt.show()
 
 

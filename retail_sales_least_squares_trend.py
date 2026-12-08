@@ -1,5 +1,5 @@
 """
-Q.5 (B): Measure trend using the Least Squares Method.
+Measure trend using the Least Squares Method.
 Dataset Source: Kaggle - Retail Sales Dataset
 """
 
@@ -63,7 +63,7 @@ def main():
     plt.legend()
     plt.grid(alpha=0.3)
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q05_B_least_squares_trend.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "least_squares_trend.png"), dpi=150)
     plt.show()
 
 

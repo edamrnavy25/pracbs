@@ -1,5 +1,5 @@
 """
-Q.8 (B): Implement Logistic Regression for binary classification.
+Implement Logistic Regression for binary classification.
 Dataset Source: Kaggle - Social Network Ads Dataset
 """
 
@@ -68,7 +68,7 @@ def main():
     axes[1].legend()
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q08_B_logistic_regression.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "logistic_regression.png"), dpi=150)
     plt.show()
 
 

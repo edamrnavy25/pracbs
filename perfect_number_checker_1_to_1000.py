@@ -1,5 +1,5 @@
 """
-Q.14 (A): Write a Python program to check whether a number is a Perfect Number.
+Write a Python program to check whether a number is a Perfect Number.
 Display all perfect numbers between 1 and 1000.
 """
 

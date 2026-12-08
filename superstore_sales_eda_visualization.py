@@ -1,5 +1,5 @@
 """
-Q.19 (A): Analyze retail sales data using descriptive statistics and data
+Analyze retail sales data using descriptive statistics and data
 visualization techniques. Dataset Source: Kaggle - Sample Superstore Dataset
 """
 
@@ -62,7 +62,7 @@ def main():
     axes[1, 1].set_title("Discount vs Profit")
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q19_A_superstore_analysis.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "superstore_analysis.png"), dpi=150)
     plt.show()
 
 

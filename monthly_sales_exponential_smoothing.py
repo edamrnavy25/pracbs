@@ -1,5 +1,5 @@
 """
-Q.14 (B): Forecast future values using Exponential Smoothing.
+Forecast future values using Exponential Smoothing.
 Dataset Source: Kaggle - Monthly Sales Dataset
 """
 
@@ -68,7 +68,7 @@ def main():
     plt.legend()
     plt.grid(alpha=0.3)
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q14_B_exponential_smoothing.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "exponential_smoothing.png"), dpi=150)
     plt.show()
 
 

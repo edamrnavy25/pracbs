@@ -1,5 +1,5 @@
 """
-Q.1 (A): Write a Python program using user-defined functions to perform
+Write a Python program using user-defined functions to perform
 addition, subtraction, multiplication, and division of two numbers.
 """
 

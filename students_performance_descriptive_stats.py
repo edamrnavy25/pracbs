@@ -1,5 +1,5 @@
 """
-Q.6 (A): Analyze students' academic performance using descriptive statistics
+Analyze students' academic performance using descriptive statistics
 and Python. (Dataset Source: Kaggle - Students Performance in Exams Dataset)
 """
 
@@ -61,7 +61,7 @@ def main():
     axes[2].tick_params(axis="x", rotation=0)
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q06_A_students_performance.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "students_performance.png"), dpi=150)
     plt.show()
 
 

@@ -1,5 +1,5 @@
 """
-Q.8 (A): Analyze customer demographics and spending patterns using measures of
+Analyze customer demographics and spending patterns using measures of
 variability and correlation. Dataset Source: Kaggle - Mall Customers Dataset
 """
 
@@ -67,7 +67,7 @@ def main():
     axes[2].set_title("Correlation Heatmap")
 
     plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, "Q08_A_mall_variability_corr.png"), dpi=150)
+    plt.savefig(os.path.join(OUTPUT_DIR, "mall_variability_corr.png"), dpi=150)
     plt.show()
 
 
